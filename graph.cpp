@@ -178,7 +178,7 @@ int within(const Graph& g, int actor, int k) {
 
     for (int distance : dist) {
         if (distance >= 1 && distance <= k) {
-            count++
+            count++;
         }
     }
     return count;
